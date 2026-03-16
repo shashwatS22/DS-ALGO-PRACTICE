@@ -1,0 +1,2792 @@
+{
+  "move_zeroes": [
+    {
+      "input": {
+        "nums": "[0, 1, 0, 3, 12]"
+      },
+      "expected": "[1, 3, 12, 0, 0]",
+      "kind": "sample"
+    },
+    {
+      "input": {
+        "nums": "[]"
+      },
+      "expected": "[]",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "nums": "[1]"
+      },
+      "expected": "[1]",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "nums": "[0, 1]"
+      },
+      "expected": "[1, 0]",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "nums": "[0, 0, 0]"
+      },
+      "expected": "[0, 0, 0]",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "nums": "[1, 2, 3]"
+      },
+      "expected": "[1, 2, 3]",
+      "kind": "edge"
+    }
+  ],
+  "two_sum_ii": [
+    {
+      "input": {
+        "numbers": "[1, 2]",
+        "target": "3"
+      },
+      "expected": "[1, 2]",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "numbers": "[1, 2, 3, 4]",
+        "target": "7"
+      },
+      "expected": "[3, 4]",
+      "kind": "edge"
+    }
+  ],
+  "valid_palindrome": [
+    {
+      "input": {
+        "s": "\"\""
+      },
+      "expected": "true",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "s": "\"a\""
+      },
+      "expected": "true",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "s": "\"ab\""
+      },
+      "expected": "false",
+      "kind": "edge"
+    }
+  ],
+  "remove_duplicates_sorted": [
+    {
+      "input": {
+        "nums": "[1]"
+      },
+      "expected": "k = 1, nums = [1, _]",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "nums": "[1, 2, 3]"
+      },
+      "expected": "k = 3, nums = [1, 2, 3, _, _, _]",
+      "kind": "edge"
+    }
+  ],
+  "squares_of_sorted_array": [
+    {
+      "input": {
+        "nums": "[0]"
+      },
+      "expected": "[0]",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "nums": "[-1, 0, 1]"
+      },
+      "expected": "[0, 1, 1]",
+      "kind": "edge"
+    }
+  ],
+  "container_with_most_water": [
+    {
+      "input": {
+        "height": "[1, 1]"
+      },
+      "expected": "1",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "height": "[1, 2, 1]"
+      },
+      "expected": "2",
+      "kind": "edge"
+    }
+  ],
+  "three_sum": [
+    {
+      "input": {
+        "nums": "[]"
+      },
+      "expected": "[]",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "nums": "[0, 0, 0]"
+      },
+      "expected": "[[0, 0, 0]]",
+      "kind": "edge"
+    }
+  ],
+  "sort_colors": [
+    {
+      "input": {
+        "nums": "[0]"
+      },
+      "expected": "[0]",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "nums": "[1, 0]"
+      },
+      "expected": "[0, 1]",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "nums": "[1, 1, 1]"
+      },
+      "expected": "[1, 1, 1]",
+      "kind": "edge"
+    }
+  ],
+  "trapping_rain_water": [
+    {
+      "input": {
+        "height": "[1]"
+      },
+      "expected": "0",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "height": "[1, 2, 1]"
+      },
+      "expected": "0",
+      "kind": "edge"
+    }
+  ],
+  "four_sum": [
+    {
+      "input": {
+        "nums": "[1, 0, -1, 0]",
+        "target": "0"
+      },
+      "expected": "[[-1, 0, 0, 1]]",
+      "kind": "edge"
+    }
+  ],
+  "maximum_average_subarray_i": [
+    {
+      "input": {
+        "nums": "[1]",
+        "k": "1"
+      },
+      "expected": "1.0",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "nums": "[1, 2, 3]",
+        "k": "3"
+      },
+      "expected": "2.0",
+      "kind": "edge"
+    }
+  ],
+  "longest_substring_no_repeat": [
+    {
+      "input": {
+        "s": "\"\""
+      },
+      "expected": "0",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "s": "\"a\""
+      },
+      "expected": "1",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "s": "\"aa\""
+      },
+      "expected": "1",
+      "kind": "edge"
+    }
+  ],
+  "permutation_in_string": [
+    {
+      "input": {
+        "s1": "\"a\"",
+        "s2": "\"a\""
+      },
+      "expected": "true",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "s1": "\"ab\"",
+        "s2": "\"a\""
+      },
+      "expected": "false",
+      "kind": "edge"
+    }
+  ],
+  "fruit_into_baskets": [
+    {
+      "input": {
+        "fruits": "[1]"
+      },
+      "expected": "1",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "fruits": "[1, 1, 1]"
+      },
+      "expected": "3",
+      "kind": "edge"
+    }
+  ],
+  "longest_repeating_character_replacement": [
+    {
+      "input": {
+        "s": "\"A\"",
+        "k": "0"
+      },
+      "expected": "1",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "s": "\"AB\"",
+        "k": "1"
+      },
+      "expected": "2",
+      "kind": "edge"
+    }
+  ],
+  "sliding_window_maximum": [
+    {
+      "input": {
+        "nums": "[1, 2]",
+        "k": "2"
+      },
+      "expected": "[2]",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "nums": "[1, 2, 3]",
+        "k": "3"
+      },
+      "expected": "[3]",
+      "kind": "edge"
+    }
+  ],
+  "binary_search": [
+    {
+      "input": {
+        "nums": "[5]",
+        "target": "5"
+      },
+      "expected": "0",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "nums": "[5]",
+        "target": "3"
+      },
+      "expected": "-1",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "nums": "[1, 2, 3]",
+        "target": "1"
+      },
+      "expected": "0",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "nums": "[1, 2, 3]",
+        "target": "3"
+      },
+      "expected": "2",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "nums": "[1, 2, 4]",
+        "target": "3"
+      },
+      "expected": "-1",
+      "kind": "edge"
+    }
+  ],
+  "find_first_last_position": [
+    {
+      "input": {
+        "nums": "[5]",
+        "target": "5"
+      },
+      "expected": "[0, 0]",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "nums": "[1, 2, 3]",
+        "target": "4"
+      },
+      "expected": "[-1, -1]",
+      "kind": "edge"
+    }
+  ],
+  "find_min_rotated": [
+    {
+      "input": {
+        "nums": "[1]"
+      },
+      "expected": "1",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "nums": "[2, 1]"
+      },
+      "expected": "1",
+      "kind": "edge"
+    }
+  ],
+  "search_in_rotated_sorted_array": [
+    {
+      "input": {
+        "nums": "[1]",
+        "target": "1"
+      },
+      "expected": "0",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "nums": "[1]",
+        "target": "0"
+      },
+      "expected": "-1",
+      "kind": "edge"
+    }
+  ],
+  "koko_eating_bananas": [
+    {
+      "input": {
+        "piles": "[1]",
+        "h": "1"
+      },
+      "expected": "1",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "piles": "[3, 6, 7, 11]",
+        "h": "4"
+      },
+      "expected": "11",
+      "kind": "edge"
+    }
+  ],
+  "capacity_ship_packages": [
+    {
+      "input": {
+        "weights": "[1]",
+        "days": "1"
+      },
+      "expected": "1",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "weights": "[1, 2, 3]",
+        "days": "3"
+      },
+      "expected": "3",
+      "kind": "edge"
+    }
+  ],
+  "split_array_largest_sum": [
+    {
+      "input": {
+        "nums": "[1]",
+        "m": "1"
+      },
+      "expected": "1",
+      "kind": "edge"
+    },
+    {
+      "input": {
+        "nums": "[1, 2]",
+        "m": "2"
+      },
+      "expected": "2",
+      "kind": "edge"
+    }
+  ],
+  "median_two_sorted_arrays": [
+    {
+      "input": {
+        "nums1": "[1]",
+        "nums2": "[]"
+      },
+      "expected": "1.0",
+      "kind": "edge"
+    }
+  ],
+  "accounts_merge": [
+    {
+      "input": {
+        "accounts": "["
+      },
+      "expected": "[\n  [\"John\",\"john00@mail.com\",\"john_newyork@mail.com\",\"johnsmith@mail.com\"],\n  [\"Mary\",\"mary@mail.com\"],\n  [\"John\",\"johnnybravo@mail.com\"]\n]",
+      "kind": "sample"
+    }
+  ],
+  "add_search_word": [
+    {
+      "input": {
+        "n": "1"
+      },
+      "expected": "0",
+      "kind": "placeholder"
+    }
+  ],
+  "add_two_numbers": [
+    {
+      "input": {
+        "l1": "[2, 4, 3]   (represents 342)",
+        "l2": "[5, 6, 4]   (represents 465)"
+      },
+      "expected": "[7, 0, 8]         (represents 807)",
+      "kind": "sample"
+    }
+  ],
+  "alien_dictionary": [
+    {
+      "input": {
+        "words": "[\"wrt\",\"wrf\",\"er\",\"ett\",\"rftt\"]"
+      },
+      "expected": "\"wertf\"",
+      "kind": "sample"
+    }
+  ],
+  "all_pairs_shortest_path_negative": [
+    {
+      "input": {
+        "n": "4",
+        "edges": "[[0,1,3],[0,3,7],[1,2,2],[2,3,1],[3,0,6],[3,1,1]]"
+      },
+      "expected": "dist[0][2] = 5  (0→1→2)\ndist[3][2] = 3  (3→1→2)\n(full 4×4 matrix)",
+      "kind": "sample"
+    }
+  ],
+  "asteroid_collision": [
+    {
+      "input": {
+        "asteroids": "[5, 10, -5]"
+      },
+      "expected": "[5, 10]",
+      "kind": "sample"
+    },
+    {
+      "input": {
+        "asteroids": "[8, -8]"
+      },
+      "expected": "[]",
+      "kind": "sample"
+    }
+  ],
+  "average_of_levels": [
+    {
+      "input": {
+        "root": "[3, 9, 20, null, null, 15, 7]"
+      },
+      "expected": "[3.0, 14.5, 11.0]",
+      "kind": "sample"
+    }
+  ],
+  "basic_calculator": [
+    {
+      "input": {
+        "s": "\"(1+(4+5+2)-3)+(6+8)\""
+      },
+      "expected": "23",
+      "kind": "sample"
+    }
+  ],
+  "basic_calculator_ii": [
+    {
+      "input": {
+        "s": "\"3+2*2\""
+      },
+      "expected": "7",
+      "kind": "sample"
+    },
+    {
+      "input": {
+        "s": "\" 3/2 \""
+      },
+      "expected": "1",
+      "kind": "sample"
+    }
+  ],
+  "binary_tree_max_path_sum": [
+    {
+      "input": {
+        "root": "[-10, 9, 20, null, null, 15, 7]"
+      },
+      "expected": "42",
+      "kind": "sample"
+    }
+  ],
+  "bst_iterator": [
+    {
+      "input": {
+        "n": "1"
+      },
+      "expected": "0",
+      "kind": "placeholder"
+    }
+  ],
+  "burst_balloons": [
+    {
+      "input": {
+        "nums": "[3, 1, 5, 8]"
+      },
+      "expected": "167",
+      "kind": "sample"
+    }
+  ],
+  "campus_bikes_ii": [
+    {
+      "input": {
+        "n": "1"
+      },
+      "expected": "0",
+      "kind": "placeholder"
+    }
+  ],
+  "candy": [
+    {
+      "input": {
+        "ratings": "[1, 0, 2]"
+      },
+      "expected": "5",
+      "kind": "sample"
+    }
+  ],
+  "car_pooling": [
+    {
+      "input": {
+        "trips": "[[2,1,5],[3,3,7]]",
+        "capacity": "4"
+      },
+      "expected": "false",
+      "kind": "sample"
+    },
+    {
+      "input": {
+        "trips": "[[2,1,5],[3,3,7]]",
+        "capacity": "5"
+      },
+      "expected": "true",
+      "kind": "sample"
+    }
+  ],
+  "cheapest_flights_k_stops": [
+    {
+      "input": {
+        "n": "3",
+        "flights": "[[0,1,100],[1,2,100],[0,2,500]]",
+        "src": "0",
+        "dst": "2",
+        "k": "1"
+      },
+      "expected": "200",
+      "kind": "sample"
+    }
+  ],
+  "climbing_stairs": [
+    {
+      "input": {
+        "n": "5"
+      },
+      "expected": "8",
+      "kind": "sample"
+    }
+  ],
+  "clone_graph": [
+    {
+      "input": {
+        "adjList": "[[2,4],[1,3],[2,4],[1,3]]"
+      },
+      "expected": "[[2,4],[1,3],[2,4],[1,3]]  (deep copy)",
+      "kind": "sample"
+    }
+  ],
+  "coin_change": [
+    {
+      "input": {
+        "coins": "[1, 5, 11]",
+        "amount": "15"
+      },
+      "expected": "3",
+      "kind": "sample"
+    }
+  ],
+  "coin_change_ii": [
+    {
+      "input": {
+        "amount": "5",
+        "coins": "[1, 2, 5]"
+      },
+      "expected": "4",
+      "kind": "sample"
+    }
+  ],
+  "combination_sum": [
+    {
+      "input": {
+        "candidates": "[2, 3, 6, 7]",
+        "target": "7"
+      },
+      "expected": "[[2,2,3],[7]]",
+      "kind": "sample"
+    }
+  ],
+  "combinations": [
+    {
+      "input": {
+        "n": "4",
+        "k": "2"
+      },
+      "expected": "[[1,2],[1,3],[1,4],[2,3],[2,4],[3,4]]",
+      "kind": "sample"
+    }
+  ],
+  "connecting_cities": [
+    {
+      "input": {
+        "n": "1"
+      },
+      "expected": "0",
+      "kind": "placeholder"
+    }
+  ],
+  "construct_quad_tree": [
+    {
+      "input": {
+        "grid": "[[0,1],[1,0]]"
+      },
+      "expected": "[[0,1],[1,0],[1,1],[1,1],[1,0]]",
+      "kind": "sample"
+    }
+  ],
+  "contains_duplicate": [
+    {
+      "input": {
+        "nums": "[1, 2, 3, 1]"
+      },
+      "expected": "true",
+      "kind": "sample"
+    }
+  ],
+  "contiguous_array": [
+    {
+      "input": {
+        "nums": "[0, 1, 0]"
+      },
+      "expected": "2",
+      "kind": "sample"
+    },
+    {
+      "input": {
+        "nums": "[0, 1, 0, 0, 1, 1, 0]"
+      },
+      "expected": "6",
+      "kind": "sample"
+    }
+  ],
+  "copy_list_random_pointer": [
+    {
+      "input": {
+        "head": "[[7,null],[13,0],[11,4],[10,2],[1,0]]"
+      },
+      "expected": "[[7,null],[13,0],[11,4],[10,2],[1,0]]\n(deep copy)",
+      "kind": "sample"
+    }
+  ],
+  "corporate_flight_bookings": [
+    {
+      "input": {
+        "bookings": "[[1,2,10],[2,3,20],[2,5,25]]",
+        "n": "5"
+      },
+      "expected": "[10, 55, 45, 25, 25]",
+      "kind": "sample"
+    }
+  ],
+  "count_numbers_unique_digits": [
+    {
+      "input": {
+        "n": "2"
+      },
+      "expected": "91",
+      "kind": "sample"
+    }
+  ],
+  "count_of_integers": [
+    {
+      "input": {
+        "num1": "\"1\"",
+        "num2": "\"12\"",
+        "min_sum": "1",
+        "max_sum": "8"
+      },
+      "expected": "11",
+      "kind": "sample"
+    }
+  ],
+  "count_primes": [
+    {
+      "input": {
+        "n": "10"
+      },
+      "expected": "4",
+      "kind": "sample"
+    }
+  ],
+  "count_range_sum": [
+    {
+      "input": {
+        "nums": "[-2, 5, -1]",
+        "lower": "-2",
+        "upper": "2"
+      },
+      "expected": "3",
+      "kind": "sample"
+    }
+  ],
+  "count_smaller_after_self": [
+    {
+      "input": {
+        "nums": "[5, 2, 6, 1]"
+      },
+      "expected": "[2, 1, 1, 0]",
+      "kind": "sample"
+    }
+  ],
+  "counting_bits": [
+    {
+      "input": {
+        "n": "5"
+      },
+      "expected": "[0, 1, 1, 2, 1, 2]",
+      "kind": "sample"
+    }
+  ],
+  "course_schedule": [
+    {
+      "input": {
+        "numCourses": "2",
+        "prerequisites": "[[1, 0]]"
+      },
+      "expected": "true",
+      "kind": "sample"
+    },
+    {
+      "input": {
+        "numCourses": "2",
+        "prerequisites": "[[1,0],[0,1]]"
+      },
+      "expected": "false",
+      "kind": "sample"
+    }
+  ],
+  "course_schedule_ii": [
+    {
+      "input": {
+        "numCourses": "4",
+        "prerequisites": "[[1,0],[2,0],[3,1],[3,2]]"
+      },
+      "expected": "[0, 1, 2, 3]  (or [0, 2, 1, 3])",
+      "kind": "sample"
+    }
+  ],
+  "critical_connections": [
+    {
+      "input": {
+        "n": "4",
+        "connections": "[[0,1],[1,2],[2,0],[1,3]]"
+      },
+      "expected": "[[1,3]]",
+      "kind": "sample"
+    }
+  ],
+  "daily_temperatures": [
+    {
+      "input": {
+        "temperatures": "[73, 74, 75, 71, 69, 72, 76, 73]"
+      },
+      "expected": "[1, 1, 4, 2, 1, 1, 0, 0]",
+      "kind": "sample"
+    }
+  ],
+  "decode_string": [
+    {
+      "input": {
+        "s": "\"3[a]2[bc]\""
+      },
+      "expected": "\"aaabcbc\"",
+      "kind": "sample"
+    },
+    {
+      "input": {
+        "s": "\"3[a2[c]]\""
+      },
+      "expected": "\"accaccacc\"",
+      "kind": "sample"
+    }
+  ],
+  "decode_ways": [
+    {
+      "input": {
+        "s": "\"226\""
+      },
+      "expected": "3",
+      "kind": "sample"
+    }
+  ],
+  "delete_node_bst": [
+    {
+      "input": {
+        "n": "1"
+      },
+      "expected": "0",
+      "kind": "placeholder"
+    }
+  ],
+  "design_circular_queue": [
+    {
+      "input": {
+        "n": "1"
+      },
+      "expected": "0",
+      "kind": "placeholder"
+    }
+  ],
+  "diameter_of_binary_tree": [
+    {
+      "input": {
+        "root": "[1, 2, 3, 4, 5]"
+      },
+      "expected": "3",
+      "kind": "sample"
+    }
+  ],
+  "distinct_subsequences": [
+    {
+      "input": {
+        "s": "\"rabbbit\"",
+        "t": "\"rabbit\""
+      },
+      "expected": "3",
+      "kind": "sample"
+    }
+  ],
+  "distribute_coins": [
+    {
+      "input": {
+        "root": "[3,0,0]"
+      },
+      "expected": "2",
+      "kind": "sample"
+    }
+  ],
+  "distribute_repeating_integers": [
+    {
+      "input": {
+        "nums": "[1,2,3,4]",
+        "quantity": "[2]"
+      },
+      "expected": "false",
+      "kind": "sample"
+    }
+  ],
+  "edit_distance": [
+    {
+      "input": {
+        "word1": "\"horse\"",
+        "word2": "\"ros\""
+      },
+      "expected": "3",
+      "kind": "sample"
+    }
+  ],
+  "equations_possible": [
+    {
+      "input": {
+        "equations": "[\"a==b\",\"b!=a\"]"
+      },
+      "expected": "false",
+      "kind": "sample"
+    }
+  ],
+  "eval_rpn": [
+    {
+      "input": {
+        "tokens": "[\"2\",\"1\",\"+\",\"3\",\"*\"]"
+      },
+      "expected": "9",
+      "kind": "sample"
+    },
+    {
+      "input": {
+        "tokens": "[\"4\",\"13\",\"5\",\"/\",\"+\"]"
+      },
+      "expected": "6",
+      "kind": "sample"
+    }
+  ],
+  "evaluate_division": [
+    {
+      "input": {
+        "equations": "[[\"a\",\"b\"],[\"b\",\"c\"]]",
+        "values": "[2.0,3.0]",
+        "queries": "[[\"a\",\"c\"],[\"b\",\"a\"],[\"a\",\"e\"],[\"a\",\"a\"],[\"x\",\"x\"]]"
+      },
+      "expected": "[6.0, 0.5, -1.0, 1.0, -1.0]",
+      "kind": "sample"
+    }
+  ],
+  "excel_sheet_column_number": [
+    {
+      "input": {
+        "columnTitle": "\"ZY\""
+      },
+      "expected": "701",
+      "kind": "sample"
+    }
+  ],
+  "factorial_trailing_zeroes": [
+    {
+      "input": {
+        "n": "25"
+      },
+      "expected": "6",
+      "kind": "sample"
+    }
+  ],
+  "falling_squares": [
+    {
+      "input": {
+        "positions": "[[1,2],[2,3],[6,1]]"
+      },
+      "expected": "[2, 5, 5]",
+      "kind": "sample"
+    }
+  ],
+  "find_all_anagrams": [
+    {
+      "input": {
+        "s": "\"cbaebabacd\"",
+        "p": "\"abc\""
+      },
+      "expected": "[0, 6]",
+      "kind": "sample"
+    }
+  ],
+  "find_all_recipes": [
+    {
+      "input": {
+        "recipes": "[\"bread\"]",
+        "ingredients": "[[\"yeast\",\"flour\"]]",
+        "supplies": "[\"yeast\",\"flour\",\"corn\"]"
+      },
+      "expected": "[\"bread\"]",
+      "kind": "sample"
+    }
+  ],
+  "find_city_smallest_neighbors": [
+    {
+      "input": {
+        "n": "4",
+        "edges": "[[0,1,3],[1,2,1],[1,3,4],[2,3,1]]",
+        "distanceThreshold": "4"
+      },
+      "expected": "3",
+      "kind": "sample"
+    }
+  ],
+  "find_duplicate_number": [
+    {
+      "input": {
+        "nums": "[1, 3, 4, 2, 2]"
+      },
+      "expected": "2",
+      "kind": "sample"
+    },
+    {
+      "input": {
+        "nums": "[3, 1, 3, 4, 2]"
+      },
+      "expected": "3",
+      "kind": "sample"
+    }
+  ],
+  "find_median_data_stream": [
+    {
+      "input": {
+        "n": "1"
+      },
+      "expected": "0",
+      "kind": "placeholder"
+    }
+  ],
+  "find_median_from_stream": [
+    {
+      "input": {
+        "n": "1"
+      },
+      "expected": "0",
+      "kind": "placeholder"
+    }
+  ],
+  "find_pivot_index": [
+    {
+      "input": {
+        "nums": "[1, 7, 3, 6, 5, 6]"
+      },
+      "expected": "3",
+      "kind": "sample"
+    }
+  ],
+  "first_bad_version": [
+    {
+      "input": {
+        "n": "5",
+        "bad": "4"
+      },
+      "expected": "4",
+      "kind": "sample"
+    }
+  ],
+  "flood_fill": [
+    {
+      "input": {
+        "image": "[[1,1,1],[1,1,0],[1,0,1]]",
+        "sr": "1",
+        "sc": "1",
+        "newColor": "2"
+      },
+      "expected": "[[2,2,2],[2,2,0],[2,0,1]]",
+      "kind": "sample"
+    }
+  ],
+  "four_sum_ii": [
+    {
+      "input": {
+        "nums1": "[1,2]",
+        "nums2": "[-2,-1]",
+        "nums3": "[-1,2]",
+        "nums4": "[0,2]"
+      },
+      "expected": "2",
+      "kind": "sample"
+    }
+  ],
+  "game_of_life": [
+    {
+      "input": {
+        "board": "[[0,1,0],[0,0,1],[1,1,1],[0,0,0]]"
+      },
+      "expected": "[[0,0,0],[1,0,1],[0,1,1],[0,1,0]]",
+      "kind": "sample"
+    }
+  ],
+  "gas_station": [
+    {
+      "input": {
+        "gas": "[1, 2, 3, 4, 5]",
+        "cost": "[3, 4, 5, 1, 2]"
+      },
+      "expected": "3",
+      "kind": "sample"
+    }
+  ],
+  "generate_parentheses": [
+    {
+      "input": {
+        "n": "3"
+      },
+      "expected": "[\"((()))\",\"(()())\",\"(())()\",\"()(())\",\"()()()\"]",
+      "kind": "sample"
+    }
+  ],
+  "group_anagrams": [
+    {
+      "input": {
+        "strs": "[\"eat\",\"tea\",\"tan\",\"ate\",\"nat\",\"bat\"]"
+      },
+      "expected": "[[\"bat\"],[\"nat\",\"tan\"],[\"ate\",\"eat\",\"tea\"]]",
+      "kind": "sample"
+    }
+  ],
+  "happy_number": [
+    {
+      "input": {
+        "n": "19"
+      },
+      "expected": "true",
+      "kind": "sample"
+    },
+    {
+      "input": {
+        "n": "2"
+      },
+      "expected": "false",
+      "kind": "sample"
+    }
+  ],
+  "house_robber": [
+    {
+      "input": {
+        "nums": "[2, 7, 9, 3, 1]"
+      },
+      "expected": "12",
+      "kind": "sample"
+    }
+  ],
+  "house_robber_ii": [
+    {
+      "input": {
+        "nums": "[2, 3, 2]"
+      },
+      "expected": "3",
+      "kind": "sample"
+    }
+  ],
+  "house_robber_iii": [
+    {
+      "input": {
+        "root": "[3,2,3,null,3,null,1]"
+      },
+      "expected": "7",
+      "kind": "sample"
+    }
+  ],
+  "implement_trie": [
+    {
+      "input": {
+        "n": "1"
+      },
+      "expected": "0",
+      "kind": "placeholder"
+    }
+  ],
+  "interleaving_string": [
+    {
+      "input": {
+        "s1": "\"aabcc\"",
+        "s2": "\"dbbca\"",
+        "s3": "\"aadbbcbcac\""
+      },
+      "expected": "true",
+      "kind": "sample"
+    }
+  ],
+  "invert_binary_tree": [
+    {
+      "input": {
+        "root": "[4, 2, 7, 1, 3, 6, 9]"
+      },
+      "expected": "[4, 7, 2, 9, 6, 3, 1]",
+      "kind": "sample"
+    }
+  ],
+  "ipo": [
+    {
+      "input": {
+        "k": "2",
+        "w": "0",
+        "profits": "[1, 2, 3]",
+        "capital": "[0, 1, 1]"
+      },
+      "expected": "4",
+      "kind": "sample"
+    }
+  ],
+  "is_bipartite": [
+    {
+      "input": {
+        "graph": "[[1,2,3],[0,2],[0,1,3],[0,2]]"
+      },
+      "expected": "false",
+      "kind": "sample"
+    }
+  ],
+  "jump_game": [
+    {
+      "input": {
+        "nums": "[2, 3, 1, 1, 4]"
+      },
+      "expected": "true",
+      "kind": "sample"
+    },
+    {
+      "input": {
+        "nums": "[3, 2, 1, 0, 4]"
+      },
+      "expected": "false",
+      "kind": "sample"
+    }
+  ],
+  "jump_game_ii": [
+    {
+      "input": {
+        "nums": "[2, 3, 1, 1, 4]"
+      },
+      "expected": "2",
+      "kind": "sample"
+    }
+  ],
+  "jump_game_vi": [
+    {
+      "input": {
+        "nums": "[1, -1, -2, 4, -7, 3]",
+        "k": "2"
+      },
+      "expected": "7",
+      "kind": "sample"
+    }
+  ],
+  "k_closest_points": [
+    {
+      "input": {
+        "points": "[[3,3],[5,-1],[-2,4]]",
+        "k": "2"
+      },
+      "expected": "[[3,3],[-2,4]]",
+      "kind": "sample"
+    }
+  ],
+  "kruskal_mst": [
+    {
+      "input": {
+        "n": "4",
+        "edges": "[[0,1,1],[0,2,4],[1,2,2],[1,3,5],[2,3,1]]"
+      },
+      "expected": "4  (edges: 0-1=1, 2-3=1, 1-2=2)",
+      "kind": "sample"
+    }
+  ],
+  "kth_largest": [
+    {
+      "input": {
+        "nums": "[3, 2, 1, 5, 6, 4]",
+        "k": "2"
+      },
+      "expected": "5",
+      "kind": "sample"
+    }
+  ],
+  "kth_smallest_bst": [
+    {
+      "input": {
+        "root": "[3, 1, 4, null, 2]",
+        "k": "1"
+      },
+      "expected": "1",
+      "kind": "sample"
+    }
+  ],
+  "kth_smallest_sorted_matrix": [
+    {
+      "input": {
+        "matrix": "[[1,5,9],[10,11,13],[12,13,15]]",
+        "k": "8"
+      },
+      "expected": "13",
+      "kind": "sample"
+    }
+  ],
+  "largest_rectangle_histogram": [
+    {
+      "input": {
+        "heights": "[2, 1, 5, 6, 2, 3]"
+      },
+      "expected": "10",
+      "kind": "sample"
+    }
+  ],
+  "last_stone_weight_ii": [
+    {
+      "input": {
+        "stones": "[2, 7, 4, 1, 8, 1]"
+      },
+      "expected": "1",
+      "kind": "sample"
+    }
+  ],
+  "letter_combinations": [
+    {
+      "input": {
+        "digits": "\"23\""
+      },
+      "expected": "[\"ad\",\"ae\",\"af\",\"bd\",\"be\",\"bf\",\"cd\",\"ce\",\"cf\"]",
+      "kind": "sample"
+    }
+  ],
+  "level_order_traversal": [
+    {
+      "input": {
+        "root": "[3, 9, 20, null, null, 15, 7]"
+      },
+      "expected": "[[3], [9, 20], [15, 7]]",
+      "kind": "sample"
+    }
+  ],
+  "linked_list_cycle": [
+    {
+      "input": {
+        "head": "[3, 2, 0, -4]",
+        "pos": "1  (tail connects to node at index 1)"
+      },
+      "expected": "true",
+      "kind": "sample"
+    },
+    {
+      "input": {
+        "head": "[1, 2]",
+        "pos": "-1  (no cycle)"
+      },
+      "expected": "false",
+      "kind": "sample"
+    }
+  ],
+  "linked_list_cycle_ii": [
+    {
+      "input": {
+        "head": "[3, 2, 0, -4]",
+        "pos": "1"
+      },
+      "expected": "Node with value 2",
+      "kind": "sample"
+    }
+  ],
+  "linked_list_random_node": [
+    {
+      "input": {
+        "head": "[1, 2, 3]"
+      },
+      "expected": "Each of 1, 2, 3 returned with probability 1/3",
+      "kind": "sample"
+    }
+  ],
+  "longest_common_subsequence": [
+    {
+      "input": {
+        "text1": "\"abcde\"",
+        "text2": "\"ace\""
+      },
+      "expected": "3",
+      "kind": "sample"
+    }
+  ],
+  "longest_consecutive": [
+    {
+      "input": {
+        "nums": "[100, 4, 200, 1, 3, 2]"
+      },
+      "expected": "4",
+      "kind": "sample"
+    }
+  ],
+  "longest_continuous_subarray": [
+    {
+      "input": {
+        "nums": "[8, 2, 4, 7]",
+        "limit": "4"
+      },
+      "expected": "2",
+      "kind": "sample"
+    },
+    {
+      "input": {
+        "nums": "[10, 1, 2, 4, 7, 2]",
+        "limit": "5"
+      },
+      "expected": "4",
+      "kind": "sample"
+    }
+  ],
+  "longest_duplicate_substring": [
+    {
+      "input": {
+        "s": "\"banana\""
+      },
+      "expected": "\"ana\"",
+      "kind": "sample"
+    }
+  ],
+  "longest_increasing_subsequence": [
+    {
+      "input": {
+        "nums": "[10, 9, 2, 5, 3, 7, 101, 18]"
+      },
+      "expected": "4",
+      "kind": "sample"
+    }
+  ],
+  "longest_palindromic_substring": [
+    {
+      "input": {
+        "s": "\"babad\""
+      },
+      "expected": "\"bab\"  (or \"aba\")",
+      "kind": "sample"
+    }
+  ],
+  "lowest_common_ancestor": [
+    {
+      "input": {
+        "root": "[3,5,1,6,2,0,8,null,null,7,4]",
+        "p": "5",
+        "q": "1"
+      },
+      "expected": "3",
+      "kind": "sample"
+    },
+    {
+      "input": {
+        "p": "5",
+        "q": "4"
+      },
+      "expected": "5",
+      "kind": "sample"
+    }
+  ],
+  "lru_cache": [
+    {
+      "input": {
+        "n": "1"
+      },
+      "expected": "0",
+      "kind": "placeholder"
+    }
+  ],
+  "max_depth": [
+    {
+      "input": {
+        "root": "[3, 9, 20, null, null, 15, 7]"
+      },
+      "expected": "3",
+      "kind": "sample"
+    }
+  ],
+  "max_product_splitted_tree": [
+    {
+      "input": {
+        "root": "[1,2,3,4,5,6]"
+      },
+      "expected": "90",
+      "kind": "sample"
+    }
+  ],
+  "maximal_rectangle": [
+    {
+      "input": {
+        "matrix": "["
+      },
+      "expected": "6",
+      "kind": "sample"
+    }
+  ],
+  "maximal_square": [
+    {
+      "input": {
+        "matrix": "["
+      },
+      "expected": "4",
+      "kind": "sample"
+    }
+  ],
+  "maximum_subarray": [
+    {
+      "input": {
+        "nums": "[-2, 1, -3, 4, -1, 2, 1, -5, 4]"
+      },
+      "expected": "6",
+      "kind": "sample"
+    }
+  ],
+  "maximum_xor": [
+    {
+      "input": {
+        "nums": "[3, 10, 5, 25, 2, 8]"
+      },
+      "expected": "28",
+      "kind": "sample"
+    }
+  ],
+  "merge_intervals": [
+    {
+      "input": {
+        "intervals": "[[1,3],[2,6],[8,10],[15,18]]"
+      },
+      "expected": "[[1,6],[8,10],[15,18]]",
+      "kind": "sample"
+    }
+  ],
+  "merge_k_sorted_lists": [
+    {
+      "input": {
+        "lists": "[[1,4,5],[1,3,4],[2,6]]"
+      },
+      "expected": "[1, 1, 2, 3, 4, 4, 5, 6]",
+      "kind": "sample"
+    }
+  ],
+  "merge_two_sorted_lists": [
+    {
+      "input": {
+        "list1": "[1, 2, 4]",
+        "list2": "[1, 3, 4]"
+      },
+      "expected": "[1, 1, 2, 3, 4, 4]",
+      "kind": "sample"
+    }
+  ],
+  "middle_of_linked_list": [
+    {
+      "input": {
+        "head": "[1, 2, 3, 4, 5]"
+      },
+      "expected": "[3, 4, 5]  (node with value 3)",
+      "kind": "sample"
+    },
+    {
+      "input": {
+        "head": "[1, 2, 3, 4, 5, 6]"
+      },
+      "expected": "[4, 5, 6]  (second middle)",
+      "kind": "sample"
+    }
+  ],
+  "min_arrows_burst_balloons": [
+    {
+      "input": {
+        "points": "[[10,16],[2,8],[1,6],[7,12]]"
+      },
+      "expected": "2",
+      "kind": "sample"
+    }
+  ],
+  "min_cost_city_negative_weights": [
+    {
+      "input": {
+        "n": "5",
+        "edges": "[[0,1,-1],[0,2,4],[1,2,3],[1,3,2],[1,4,2],[3,2,5],[3,1,1],[4,3,-3]]",
+        "src": "0"
+      },
+      "expected": "dist = [0, -1, 2, -2, 1]",
+      "kind": "sample"
+    }
+  ],
+  "min_cost_climbing_stairs": [
+    {
+      "input": {
+        "cost": "[10, 15, 20]"
+      },
+      "expected": "15",
+      "kind": "sample"
+    }
+  ],
+  "min_cost_connect_points": [
+    {
+      "input": {
+        "points": "[[0,0],[2,2],[3,10],[5,2],[7,0]]"
+      },
+      "expected": "20",
+      "kind": "sample"
+    }
+  ],
+  "min_cost_reach_destination_time": [
+    {
+      "input": {
+        "maxTime": "30",
+        "edges": "[[0,1,10],[1,2,10],[2,5,10],[0,3,1],[3,4,10],[4,5,15]]",
+        "passingFees": "[5,1,2,20,20,3]"
+      },
+      "expected": "11",
+      "kind": "sample"
+    }
+  ],
+  "min_cost_tree_leaf_values": [
+    {
+      "input": {
+        "arr": "[6, 2, 4]"
+      },
+      "expected": "32",
+      "kind": "sample"
+    }
+  ],
+  "min_genetic_mutation": [
+    {
+      "input": {
+        "startGene": "\"AACCGGTT\"",
+        "endGene": "\"AACCGGTA\"",
+        "bank": "[\"AACCGGTA\"]"
+      },
+      "expected": "1",
+      "kind": "sample"
+    }
+  ],
+  "min_insertions_palindrome": [
+    {
+      "input": {
+        "s": "\"zzazz\""
+      },
+      "expected": "0",
+      "kind": "sample"
+    },
+    {
+      "input": {
+        "s": "\"mbadm\""
+      },
+      "expected": "2",
+      "kind": "sample"
+    }
+  ],
+  "min_k_consecutive_bit_flips": [
+    {
+      "input": {
+        "nums": "[0, 0, 0, 1, 0, 1, 1, 0]",
+        "k": "3"
+      },
+      "expected": "3",
+      "kind": "sample"
+    }
+  ],
+  "min_stack": [
+    {
+      "input": {
+        "n": "1"
+      },
+      "expected": "0",
+      "kind": "placeholder"
+    }
+  ],
+  "minimum_depth": [
+    {
+      "input": {
+        "root": "[3, 9, 20, null, null, 15, 7]"
+      },
+      "expected": "2",
+      "kind": "sample"
+    }
+  ],
+  "minimum_height_trees": [
+    {
+      "input": {
+        "n": "4",
+        "edges": "[[1,0],[1,2],[1,3]]"
+      },
+      "expected": "[1]",
+      "kind": "sample"
+    }
+  ],
+  "minimum_path_sum": [
+    {
+      "input": {
+        "grid": "[[1,3,1],[1,5,1],[4,2,1]]"
+      },
+      "expected": "7",
+      "kind": "sample"
+    }
+  ],
+  "minimum_window_substring": [
+    {
+      "input": {
+        "s": "\"ADOBECODEBANC\"",
+        "t": "\"ABC\""
+      },
+      "expected": "\"BANC\"",
+      "kind": "sample"
+    }
+  ],
+  "missing_number": [
+    {
+      "input": {
+        "nums": "[3, 0, 1]"
+      },
+      "expected": "2",
+      "kind": "sample"
+    }
+  ],
+  "most_stones_removed": [
+    {
+      "input": {
+        "n": "1"
+      },
+      "expected": "0",
+      "kind": "placeholder"
+    }
+  ],
+  "n_queens": [
+    {
+      "input": {
+        "n": "4"
+      },
+      "expected": "[[\".Q..\",\"...Q\",\"Q...\",\"..Q.\"],[\"..Q.\",\"Q...\",\"...Q\",\".Q..\"]]",
+      "kind": "sample"
+    }
+  ],
+  "network_delay_time": [
+    {
+      "input": {
+        "times": "[[2,1,1],[2,3,1],[3,4,1]]",
+        "n": "4",
+        "k": "2"
+      },
+      "expected": "2",
+      "kind": "sample"
+    }
+  ],
+  "next_greater_element_i": [
+    {
+      "input": {
+        "nums1": "[4, 1, 2]",
+        "nums2": "[1, 3, 4, 2]"
+      },
+      "expected": "[-1, 3, -1]",
+      "kind": "sample"
+    }
+  ],
+  "non_negative_integers": [
+    {
+      "input": {
+        "n": "1"
+      },
+      "expected": "0",
+      "kind": "placeholder"
+    }
+  ],
+  "non_overlapping_intervals": [
+    {
+      "input": {
+        "intervals": "[[1,2],[2,3],[3,4],[1,3]]"
+      },
+      "expected": "1",
+      "kind": "sample"
+    }
+  ],
+  "num_submatrix_sum_target": [
+    {
+      "input": {
+        "matrix": "[[0,1,0],[1,1,1],[0,1,0]]",
+        "target": "0"
+      },
+      "expected": "4",
+      "kind": "sample"
+    }
+  ],
+  "number_of_1_bits": [
+    {
+      "input": {
+        "n": "11  (binary: 1011)"
+      },
+      "expected": "3",
+      "kind": "sample"
+    }
+  ],
+  "number_of_connected_components": [
+    {
+      "input": {
+        "n": "5",
+        "edges": "[[0,1],[1,2],[3,4]]"
+      },
+      "expected": "2",
+      "kind": "sample"
+    }
+  ],
+  "number_of_digit_one": [
+    {
+      "input": {
+        "n": "13"
+      },
+      "expected": "6",
+      "kind": "sample"
+    }
+  ],
+  "number_of_islands": [
+    {
+      "input": {
+        "grid": "["
+      },
+      "expected": "1",
+      "kind": "sample"
+    }
+  ],
+  "numbers_at_most_n": [
+    {
+      "input": {
+        "digits": "[\"1\",\"3\",\"5\",\"7\"]",
+        "n": "100"
+      },
+      "expected": "20",
+      "kind": "sample"
+    }
+  ],
+  "ones_and_zeroes": [
+    {
+      "input": {
+        "strs": "[\"10\",\"0001\",\"111001\",\"1\",\"0\"]",
+        "m": "5",
+        "n": "3"
+      },
+      "expected": "4",
+      "kind": "sample"
+    }
+  ],
+  "online_stock_span": [
+    {
+      "input": {
+        "n": "1"
+      },
+      "expected": "0",
+      "kind": "placeholder"
+    }
+  ],
+  "open_the_lock": [
+    {
+      "input": {
+        "deadends": "[\"0201\",\"0101\",\"0102\",\"1212\",\"2002\"]",
+        "target": "\"0202\""
+      },
+      "expected": "6",
+      "kind": "sample"
+    }
+  ],
+  "optimize_water_distribution": [
+    {
+      "input": {
+        "n": "3",
+        "wells": "[1,2,2]",
+        "pipes": "[[1,2,1],[2,3,1]]"
+      },
+      "expected": "3",
+      "kind": "sample"
+    }
+  ],
+  "pacific_atlantic_water_flow": [
+    {
+      "input": {
+        "heights": "["
+      },
+      "expected": "[[0,4],[1,3],[1,4],[2,2],[3,0],[3,1],[4,0]]",
+      "kind": "sample"
+    }
+  ],
+  "palindrome_linked_list": [
+    {
+      "input": {
+        "head": "[1, 2, 2, 1]"
+      },
+      "expected": "true",
+      "kind": "sample"
+    },
+    {
+      "input": {
+        "head": "[1, 2]"
+      },
+      "expected": "false",
+      "kind": "sample"
+    }
+  ],
+  "palindrome_partitioning": [
+    {
+      "input": {
+        "s": "\"aab\""
+      },
+      "expected": "[[\"a\",\"a\",\"b\"],[\"aa\",\"b\"]]",
+      "kind": "sample"
+    }
+  ],
+  "palindrome_partitioning_ii": [
+    {
+      "input": {
+        "s": "\"aab\""
+      },
+      "expected": "1",
+      "kind": "sample"
+    }
+  ],
+  "palindromic_substrings": [
+    {
+      "input": {
+        "s": "\"aaa\""
+      },
+      "expected": "6",
+      "kind": "sample"
+    }
+  ],
+  "partition_equal_subset": [
+    {
+      "input": {
+        "nums": "[1, 5, 11, 5]"
+      },
+      "expected": "true",
+      "kind": "sample"
+    }
+  ],
+  "partition_labels": [
+    {
+      "input": {
+        "s": "\"ababcbacadefegdehijhklij\""
+      },
+      "expected": "[9, 7, 8]",
+      "kind": "sample"
+    }
+  ],
+  "path_sum": [
+    {
+      "input": {
+        "n": "1"
+      },
+      "expected": "0",
+      "kind": "placeholder"
+    }
+  ],
+  "path_sum_ii": [
+    {
+      "input": {
+        "root": "[5,4,8,11,null,13,4,7,2,null,null,5,1]",
+        "targetSum": "22"
+      },
+      "expected": "[[5,4,11,2],[5,8,4,5]]",
+      "kind": "sample"
+    }
+  ],
+  "path_with_minimum_effort": [
+    {
+      "input": {
+        "heights": "[[1,2,2],[3,8,2],[5,3,5]]"
+      },
+      "expected": "2",
+      "kind": "sample"
+    }
+  ],
+  "pattern_132": [
+    {
+      "input": {
+        "nums": "[3, 1, 4, 2]"
+      },
+      "expected": "true",
+      "kind": "sample"
+    },
+    {
+      "input": {
+        "nums": "[-1, 3, 2, 0]"
+      },
+      "expected": "true",
+      "kind": "sample"
+    }
+  ],
+  "pattern_occurrences": [
+    {
+      "input": {
+        "text": "\"aabaabaabaab\"",
+        "pattern": "\"aab\""
+      },
+      "expected": "[0, 3, 6, 9]",
+      "kind": "sample"
+    }
+  ],
+  "perfect_squares": [
+    {
+      "input": {
+        "n": "12"
+      },
+      "expected": "3",
+      "kind": "sample"
+    }
+  ],
+  "permutations": [
+    {
+      "input": {
+        "nums": "[1, 2, 3]"
+      },
+      "expected": "[[1,2,3],[1,3,2],[2,1,3],[2,3,1],[3,1,2],[3,2,1]]",
+      "kind": "sample"
+    }
+  ],
+  "populate_next_right": [
+    {
+      "input": {
+        "root": "[1,2,3,4,5,6,7]"
+      },
+      "expected": "[1→#, 2→3→#, 4→5→6→7→#]",
+      "kind": "sample"
+    }
+  ],
+  "pow_x_n": [
+    {
+      "input": {
+        "x": "2.0",
+        "n": "10"
+      },
+      "expected": "1024.0",
+      "kind": "sample"
+    },
+    {
+      "input": {
+        "x": "2.1",
+        "n": "3"
+      },
+      "expected": "9.261",
+      "kind": "sample"
+    }
+  ],
+  "product_except_self": [
+    {
+      "input": {
+        "n": "1"
+      },
+      "expected": "0",
+      "kind": "placeholder"
+    }
+  ],
+  "profitable_schemes": [
+    {
+      "input": {
+        "n": "5",
+        "minProfit": "3",
+        "group": "[2,2]",
+        "profit": "[2,3]"
+      },
+      "expected": "2",
+      "kind": "sample"
+    }
+  ],
+  "random_pick_index": [
+    {
+      "input": {
+        "nums": "[1, 2, 3, 3, 3]"
+      },
+      "expected": "One of {2,3,4} for target=3, 0 for target=1",
+      "kind": "sample"
+    }
+  ],
+  "random_pick_with_weight": [
+    {
+      "input": {
+        "n": "1"
+      },
+      "expected": "0",
+      "kind": "placeholder"
+    }
+  ],
+  "range_addition": [
+    {
+      "input": {
+        "n": "5",
+        "updates": "[[1,3,2],[2,4,3],[0,2,-2]]"
+      },
+      "expected": "[-2, 0, 3, 5, 3]",
+      "kind": "sample"
+    }
+  ],
+  "range_maximum_query": [
+    {
+      "input": {
+        "arr": "[1, 3, 2, 7, 9, 11, 3, 5, 8]",
+        "query": "(1, 6)"
+      },
+      "expected": "11",
+      "kind": "sample"
+    }
+  ],
+  "range_minimum_query": [
+    {
+      "input": {
+        "arr": "[2, 4, 3, 1, 6, 7, 8, 9, 1, 7]",
+        "queries": "[(0,4),(4,7),(2,9)]"
+      },
+      "expected": "[1, 6, 1]",
+      "kind": "sample"
+    }
+  ],
+  "range_sum_query": [
+    {
+      "input": {
+        "nums": "[-2, 0, 3, -5, 2, -1]",
+        "queries": "[sumRange(0,2), sumRange(2,5), sumRange(0,5)]"
+      },
+      "expected": "[1, -1, -3]",
+      "kind": "sample"
+    }
+  ],
+  "range_sum_query_2d": [
+    {
+      "input": {
+        "matrix": "[",
+        "query": "sumRegion(2,1,4,3)"
+      },
+      "expected": "8",
+      "kind": "sample"
+    }
+  ],
+  "range_sum_query_mutable": [
+    {
+      "input": {
+        "nums": "[1, 3, 5]"
+      },
+      "expected": "9, null, 8",
+      "kind": "sample"
+    }
+  ],
+  "reconstruct_itinerary": [
+    {
+      "input": {
+        "tickets": "[[\"MUC\",\"LHR\"],[\"JFK\",\"MUC\"],[\"SFO\",\"SJC\"],[\"LHR\",\"SFO\"]]"
+      },
+      "expected": "[\"JFK\",\"MUC\",\"LHR\",\"SFO\",\"SJC\"]",
+      "kind": "sample"
+    }
+  ],
+  "recover_bst": [
+    {
+      "input": {
+        "root": "[1, 3, null, null, 2]"
+      },
+      "expected": "[3, 1, null, null, 2]",
+      "kind": "sample"
+    }
+  ],
+  "redundant_connection": [
+    {
+      "input": {
+        "edges": "[[1,2],[1,3],[2,3]]"
+      },
+      "expected": "[2,3]",
+      "kind": "sample"
+    }
+  ],
+  "remove_nth_from_end": [
+    {
+      "input": {
+        "head": "[1, 2, 3, 4, 5]",
+        "n": "2"
+      },
+      "expected": "[1, 2, 3, 5]",
+      "kind": "sample"
+    }
+  ],
+  "reorder_list": [
+    {
+      "input": {
+        "head": "[1, 2, 3, 4]"
+      },
+      "expected": "[1, 4, 2, 3]",
+      "kind": "sample"
+    }
+  ],
+  "repeated_string_match": [
+    {
+      "input": {
+        "a": "\"abcd\"",
+        "b": "\"cdabcdab\""
+      },
+      "expected": "3",
+      "kind": "sample"
+    }
+  ],
+  "repeated_substring_pattern": [
+    {
+      "input": {
+        "s": "\"abcabcabcabc\""
+      },
+      "expected": "true",
+      "kind": "sample"
+    }
+  ],
+  "replace_words": [
+    {
+      "input": {
+        "dictionary": "[\"cat\",\"bat\",\"rat\"]",
+        "sentence": "\"the cattle was rattled by the battery\""
+      },
+      "expected": "\"the cat was rat by the bat\"",
+      "kind": "sample"
+    }
+  ],
+  "reverse_linked_list": [
+    {
+      "input": {
+        "head": "[1, 2, 3, 4, 5]"
+      },
+      "expected": "[5, 4, 3, 2, 1]",
+      "kind": "sample"
+    }
+  ],
+  "reverse_pairs": [
+    {
+      "input": {
+        "nums": "[2, 4, 3, 5, 1]"
+      },
+      "expected": "3",
+      "kind": "sample"
+    }
+  ],
+  "right_side_view": [
+    {
+      "input": {
+        "root": "[1, 2, 3, null, 5, null, 4]"
+      },
+      "expected": "[1, 3, 4]",
+      "kind": "sample"
+    }
+  ],
+  "rotate_image": [
+    {
+      "input": {
+        "matrix": "[[1,2,3],[4,5,6],[7,8,9]]"
+      },
+      "expected": "[[7,4,1],[8,5,2],[9,6,3]]",
+      "kind": "sample"
+    }
+  ],
+  "rotting_oranges": [
+    {
+      "input": {
+        "grid": "[[2,1,1],[1,1,0],[0,1,1]]"
+      },
+      "expected": "4",
+      "kind": "sample"
+    },
+    {
+      "input": {
+        "grid": "[[2,1,1],[0,1,1],[1,0,1]]"
+      },
+      "expected": "-1",
+      "kind": "sample"
+    }
+  ],
+  "search_2d_matrix_ii": [
+    {
+      "input": {
+        "matrix": "[",
+        "target": "5"
+      },
+      "expected": "true",
+      "kind": "sample"
+    }
+  ],
+  "search_bst": [
+    {
+      "input": {
+        "root": "[4,2,7,1,3]",
+        "val": "2"
+      },
+      "expected": "[2, 1, 3]",
+      "kind": "sample"
+    }
+  ],
+  "search_rotated_array": [
+    {
+      "input": {
+        "n": "1"
+      },
+      "expected": "0",
+      "kind": "placeholder"
+    }
+  ],
+  "serialize_deserialize_binary_tree": [
+    {
+      "input": {
+        "root": "[1, 2, 3, null, null, 4, 5]"
+      },
+      "expected": "serialize → \"1,2,3,null,null,4,5\"\ndeserialize → same tree",
+      "kind": "sample"
+    }
+  ],
+  "set_matrix_zeroes": [
+    {
+      "input": {
+        "matrix": "[[1,1,1],[1,0,1],[1,1,1]]"
+      },
+      "expected": "[[1,0,1],[0,0,0],[1,0,1]]",
+      "kind": "sample"
+    }
+  ],
+  "shortest_palindrome": [
+    {
+      "input": {
+        "s": "\"abcd\""
+      },
+      "expected": "\"dcbabcd\"",
+      "kind": "sample"
+    }
+  ],
+  "shortest_path_binary_matrix": [
+    {
+      "input": {
+        "grid": "[[0,1],[1,0]]"
+      },
+      "expected": "2",
+      "kind": "sample"
+    },
+    {
+      "input": {
+        "grid": "[[0,0,0],[1,1,0],[1,1,0]]"
+      },
+      "expected": "4",
+      "kind": "sample"
+    }
+  ],
+  "shortest_path_visiting_all_nodes": [
+    {
+      "input": {
+        "graph": "[[1,2,3],[0],[0],[0]]"
+      },
+      "expected": "4",
+      "kind": "sample"
+    }
+  ],
+  "single_number": [
+    {
+      "input": {
+        "nums": "[4, 1, 2, 1, 2]"
+      },
+      "expected": "4",
+      "kind": "sample"
+    }
+  ],
+  "single_number_ii": [
+    {
+      "input": {
+        "nums": "[2, 2, 3, 2]"
+      },
+      "expected": "3",
+      "kind": "sample"
+    }
+  ],
+  "single_number_iii": [
+    {
+      "input": {
+        "nums": "[1, 2, 1, 3, 2, 5]"
+      },
+      "expected": "[3, 5]",
+      "kind": "sample"
+    }
+  ],
+  "skyline_problem": [
+    {
+      "input": {
+        "buildings": "[[2,9,10],[3,7,15],[5,12,12],[15,20,10],[19,24,8]]"
+      },
+      "expected": "[[2,10],[3,15],[7,12],[12,0],[15,10],[20,8],[24,0]]",
+      "kind": "sample"
+    }
+  ],
+  "sliding_window_maximum_rmq": [
+    {
+      "input": {
+        "n": "1"
+      },
+      "expected": "0",
+      "kind": "placeholder"
+    }
+  ],
+  "sliding_window_median": [
+    {
+      "input": {
+        "nums": "[1, 3, -1, -3, 5, 3, 6, 7]",
+        "k": "3"
+      },
+      "expected": "[1.0, -1.0, -1.0, 3.0, 5.0, 6.0]",
+      "kind": "sample"
+    }
+  ],
+  "sort_array": [
+    {
+      "input": {
+        "nums": "[5, 1, 1, 2, 0, 0]"
+      },
+      "expected": "[0, 0, 1, 1, 2, 5]",
+      "kind": "sample"
+    }
+  ],
+  "sort_items_by_groups": [
+    {
+      "input": {
+        "n": "8",
+        "m": "2",
+        "group": "[-1,-1,1,0,0,1,0,-1]",
+        "beforeItems": "[[],[6],[5],[6],[3,6],[],[],[]]"
+      },
+      "expected": "[6,3,4,1,5,2,0,7]  (one valid answer)",
+      "kind": "sample"
+    }
+  ],
+  "sorted_array_to_bst": [
+    {
+      "input": {
+        "nums": "[-10, -3, 0, 5, 9]"
+      },
+      "expected": "[0, -3, 9, -10, null, 5]  (one valid answer)",
+      "kind": "sample"
+    }
+  ],
+  "spiral_matrix": [
+    {
+      "input": {
+        "matrix": "[[1,2,3],[4,5,6],[7,8,9]]"
+      },
+      "expected": "[1, 2, 3, 6, 9, 8, 7, 4, 5]",
+      "kind": "sample"
+    }
+  ],
+  "stickers_to_spell_word": [
+    {
+      "input": {
+        "stickers": "[\"with\",\"example\",\"science\"]",
+        "target": "\"thehat\""
+      },
+      "expected": "3",
+      "kind": "sample"
+    }
+  ],
+  "str_str": [
+    {
+      "input": {
+        "haystack": "\"sadbutsad\"",
+        "needle": "\"sad\""
+      },
+      "expected": "0",
+      "kind": "sample"
+    }
+  ],
+  "strange_printer": [
+    {
+      "input": {
+        "s": "\"aaabbb\""
+      },
+      "expected": "2",
+      "kind": "sample"
+    },
+    {
+      "input": {
+        "s": "\"aba\""
+      },
+      "expected": "2",
+      "kind": "sample"
+    }
+  ],
+  "subarray_sum_equals_k": [
+    {
+      "input": {
+        "nums": "[1, 1, 1]",
+        "k": "2"
+      },
+      "expected": "2",
+      "kind": "sample"
+    },
+    {
+      "input": {
+        "nums": "[1, 2, 3]",
+        "k": "3"
+      },
+      "expected": "2",
+      "kind": "sample"
+    }
+  ],
+  "subarray_sums_divisible_by_k": [
+    {
+      "input": {
+        "nums": "[4, 5, 0, -2, -3, 1]",
+        "k": "5"
+      },
+      "expected": "7",
+      "kind": "sample"
+    }
+  ],
+  "subarrays_k_different_integers": [
+    {
+      "input": {
+        "nums": "[1, 2, 1, 2, 3]",
+        "k": "2"
+      },
+      "expected": "7",
+      "kind": "sample"
+    }
+  ],
+  "subsets": [
+    {
+      "input": {
+        "nums": "[1, 2, 3]"
+      },
+      "expected": "[[], [1], [2], [3], [1,2], [1,3], [2,3], [1,2,3]]",
+      "kind": "sample"
+    }
+  ],
+  "subsets_ii": [
+    {
+      "input": {
+        "nums": "[1, 2, 2]"
+      },
+      "expected": "[[], [1], [2], [1,2], [2,2], [1,2,2]]",
+      "kind": "sample"
+    }
+  ],
+  "sudoku_solver": [
+    {
+      "input": {
+        "board": "["
+      },
+      "expected": "Solved board (filled in place)",
+      "kind": "sample"
+    }
+  ],
+  "sum_of_two_integers": [
+    {
+      "input": {
+        "a": "1",
+        "b": "2"
+      },
+      "expected": "3",
+      "kind": "sample"
+    }
+  ],
+  "sum_subarray_minimums": [
+    {
+      "input": {
+        "arr": "[3, 1, 2, 4]"
+      },
+      "expected": "17",
+      "kind": "sample"
+    }
+  ],
+  "super_pow": [
+    {
+      "input": {
+        "a": "2",
+        "b": "[1, 0]"
+      },
+      "expected": "1024",
+      "kind": "sample"
+    }
+  ],
+  "surrounded_regions": [
+    {
+      "input": {
+        "board": "["
+      },
+      "expected": "[\n  [\"X\",\"X\",\"X\",\"X\"],\n  [\"X\",\"X\",\"X\",\"X\"],\n  [\"X\",\"X\",\"X\",\"X\"],\n  [\"X\",\"O\",\"X\",\"X\"]\n]",
+      "kind": "sample"
+    }
+  ],
+  "swim_in_rising_water": [
+    {
+      "input": {
+        "grid": "[[0,2],[1,3]]"
+      },
+      "expected": "3",
+      "kind": "sample"
+    }
+  ],
+  "target_sum": [
+    {
+      "input": {
+        "nums": "[1, 1, 1, 1, 1]",
+        "target": "3"
+      },
+      "expected": "5",
+      "kind": "sample"
+    }
+  ],
+  "task_scheduler": [
+    {
+      "input": {
+        "tasks": "[\"A\",\"A\",\"A\",\"B\",\"B\",\"B\"]",
+        "n": "2"
+      },
+      "expected": "8",
+      "kind": "sample"
+    }
+  ],
+  "top_k_frequent": [
+    {
+      "input": {
+        "nums": "[1,1,1,2,2,3]",
+        "k": "2"
+      },
+      "expected": "[1, 2]",
+      "kind": "sample"
+    }
+  ],
+  "two_sum": [
+    {
+      "input": {
+        "nums": "[2, 7, 11, 15]",
+        "target": "9"
+      },
+      "expected": "[0, 1]",
+      "kind": "sample"
+    }
+  ],
+  "ugly_number_ii": [
+    {
+      "input": {
+        "n": "1"
+      },
+      "expected": "0",
+      "kind": "placeholder"
+    }
+  ],
+  "unique_paths": [
+    {
+      "input": {
+        "m": "3",
+        "n": "7"
+      },
+      "expected": "28",
+      "kind": "sample"
+    }
+  ],
+  "valid_anagram": [
+    {
+      "input": {
+        "s": "\"anagram\"",
+        "t": "\"nagaram\""
+      },
+      "expected": "true",
+      "kind": "sample"
+    },
+    {
+      "input": {
+        "s": "\"rat\"",
+        "t": "\"car\""
+      },
+      "expected": "false",
+      "kind": "sample"
+    }
+  ],
+  "valid_parentheses": [
+    {
+      "input": {
+        "s": "\"()[]{}\""
+      },
+      "expected": "true",
+      "kind": "sample"
+    },
+    {
+      "input": {
+        "s": "\"([)]\""
+      },
+      "expected": "false",
+      "kind": "sample"
+    }
+  ],
+  "validate_bst": [
+    {
+      "input": {
+        "root": "[5, 1, 4, null, null, 3, 6]"
+      },
+      "expected": "false",
+      "kind": "sample"
+    }
+  ],
+  "walls_and_gates": [
+    {
+      "input": {
+        "rooms": "["
+      },
+      "expected": "[\n  [3,  -1,  0,  1],\n  [2,   2,  1, -1],\n  [1,  -1,  2, -1],\n  [0,  -1,  3,  4]\n]",
+      "kind": "sample"
+    }
+  ],
+  "word_break": [
+    {
+      "input": {
+        "s": "\"leetcode\"",
+        "wordDict": "[\"leet\",\"code\"]"
+      },
+      "expected": "true",
+      "kind": "sample"
+    }
+  ],
+  "word_ladder": [
+    {
+      "input": {
+        "beginWord": "\"hit\"",
+        "endWord": "\"cog\"",
+        "wordList": "[\"hot\",\"dot\",\"dog\",\"lot\",\"log\",\"cog\"]"
+      },
+      "expected": "5",
+      "kind": "sample"
+    }
+  ],
+  "word_search": [
+    {
+      "input": {
+        "n": "1"
+      },
+      "expected": "0",
+      "kind": "placeholder"
+    }
+  ],
+  "word_search_ii": [
+    {
+      "input": {
+        "board": "[[\"o\",\"a\",\"a\",\"n\"],[\"e\",\"t\",\"a\",\"e\"],[\"i\",\"h\",\"k\",\"r\"],[\"i\",\"f\",\"l\",\"v\"]]",
+        "words": "[\"oath\",\"pea\",\"eat\",\"rain\"]"
+      },
+      "expected": "[\"eat\",\"oath\"]",
+      "kind": "sample"
+    }
+  ],
+  "zigzag_level_order": [
+    {
+      "input": {
+        "root": "[3, 9, 20, null, null, 15, 7]"
+      },
+      "expected": "[[3], [20, 9], [15, 7]]",
+      "kind": "sample"
+    }
+  ]
+}

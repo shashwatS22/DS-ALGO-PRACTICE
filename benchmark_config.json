@@ -1,0 +1,182 @@
+{
+  "move_zeroes": {
+    "type": "array_nums",
+    "template": "alternating_01",
+    "ratio": 2.0,
+    "sizes": [
+      1000,
+      2000,
+      4000,
+      8000
+    ],
+    "time_limit_ms": 5000,
+    "rust_mut_params": [
+      "nums"
+    ]
+  },
+  "two_sum_ii": {
+    "type": "array_nums",
+    "template": "sorted_range",
+    "ratio": 2.0,
+    "sizes": [
+      1000,
+      2000,
+      4000,
+      8000
+    ],
+    "time_limit_ms": 5000
+  },
+  "container_with_most_water": {
+    "type": "array_nums",
+    "template": "height_range",
+    "ratio": 2.0,
+    "sizes": [
+      1000,
+      2000,
+      4000,
+      8000
+    ],
+    "time_limit_ms": 5000
+  },
+  "valid_palindrome": {
+    "type": "string",
+    "template": "all_a",
+    "ratio": 2.0,
+    "sizes": [
+      1000,
+      2000,
+      4000,
+      8000
+    ],
+    "time_limit_ms": 5000
+  },
+  "maximum_average_subarray_i": {
+    "type": "array_nums",
+    "template": "k_subarray",
+    "ratio": 2.0,
+    "sizes": [
+      1000,
+      2000,
+      4000,
+      8000
+    ],
+    "time_limit_ms": 5000
+  },
+  "longest_substring_no_repeat": {
+    "type": "string",
+    "template": "all_a",
+    "ratio": 2.0,
+    "sizes": [
+      1000,
+      2000,
+      4000,
+      8000
+    ],
+    "time_limit_ms": 5000
+  },
+  "binary_search": {
+    "type": "array_nums",
+    "template": "identity_target",
+    "ratio": 1.0,
+    "sizes": [
+      1000,
+      2000,
+      4000,
+      8000
+    ],
+    "time_limit_ms": 5000,
+    "rust_param_mapping": {
+      "nums": "numbers"
+    }
+  },
+  "find_first_last_position": {
+    "type": "array_nums",
+    "template": "identity_target",
+    "ratio": 1.0,
+    "sizes": [
+      1000,
+      2000,
+      4000,
+      8000
+    ],
+    "time_limit_ms": 5000,
+    "rust_param_mapping": {
+      "nums": "numbers"
+    }
+  },
+  "koko_eating_bananas": {
+    "type": "array_piles",
+    "template": "piles_constant",
+    "ratio": 1.0,
+    "sizes": [
+      1000,
+      2000,
+      4000,
+      8000
+    ],
+    "time_limit_ms": 5000
+  },
+  "capacity_ship_packages": {
+    "type": "array_weights",
+    "template": "weights_days",
+    "ratio": 1.0,
+    "sizes": [
+      1000,
+      2000,
+      4000,
+      8000
+    ],
+    "time_limit_ms": 5000
+  },
+  "squares_of_sorted_array": {
+    "type": "array_nums",
+    "template": "nums_only",
+    "ratio": 2.0,
+    "sizes": [
+      1000,
+      2000,
+      4000,
+      8000
+    ],
+    "time_limit_ms": 5000
+  },
+  "three_sum": {
+    "type": "array_nums",
+    "template": "nums_only",
+    "ratio": 2.0,
+    "sizes": [
+      500,
+      1000,
+      2000,
+      4000
+    ],
+    "time_limit_ms": 5000
+  },
+  "sort_colors": {
+    "type": "array_nums",
+    "template": "alternating_01",
+    "ratio": 2.0,
+    "sizes": [
+      1000,
+      2000,
+      4000,
+      8000
+    ],
+    "time_limit_ms": 5000,
+    "rust_mut_params": [
+      "nums"
+    ]
+  },
+  "find_min_rotated": {
+    "type": "array_nums",
+    "template": "nums_only",
+    "ratio": 1.0,
+    "sizes": [
+      1000,
+      2000,
+      4000,
+      8000
+    ],
+    "time_limit_ms": 5000
+  }
+}
